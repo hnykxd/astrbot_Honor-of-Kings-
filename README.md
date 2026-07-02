@@ -83,7 +83,7 @@ data/config/astrbot_plugin_king_glory_config.json
 | `request_timeout` | `60` | 外部请求超时秒数。 |
 | `max_concurrency` | `4` | 抓取出装等多请求数据时的最大并发。 |
 
-> 请不要把真实 API Key 提交到 GitHub。仓库中的 `_conf_schema.json` 只提供空默认值。
+> 仓库中的 `_conf_schema.json` 只提供空默认值,需要你自己添加自己的api key
 
 ## 数据来源与存储
 
