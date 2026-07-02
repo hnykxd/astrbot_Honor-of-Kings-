@@ -1,0 +1,12 @@
+name: astrbot_plugin_king_glory
+desc: 王者荣耀天元之弈数据日报、英雄推荐、战力计算和出装趋势分析。
+help: 发送 /king 查看日报；/king bind 绑定当前群；/king refresh 手动刷新。
+version: v0.1.0
+author: Codex
+repo: "https://github.com/hnykxd/astrbot_Honor-of-Kings-.git"
+support_platforms:
+  - aiocqhttp
+  - qq_official
+  - qq_official_webhook
+  - weixin_oc
+astrbot_version: ">=4.9.2"

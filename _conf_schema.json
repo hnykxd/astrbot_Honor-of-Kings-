@@ -1,0 +1,83 @@
+{
+  "target_origins": {
+    "description": "主动推送目标会话列表，建议使用 /king bind 自动写入。",
+    "type": "list",
+    "default": []
+  },
+  "daily_hour": {
+    "description": "每日自动抓取并推送的小时，按 Asia/Shanghai 计算。",
+    "type": "int",
+    "default": 10
+  },
+  "daily_minute": {
+    "description": "每日自动抓取并推送的分钟。",
+    "type": "int",
+    "default": 0
+  },
+  "site_base_url": {
+    "description": "天元之弈数据站地址。",
+    "type": "string",
+    "default": "https://tianyuanzhiyi.com"
+  },
+  "game_modes": {
+    "description": "抓取的英雄数据模式，5 表示巅峰千强。",
+    "type": "list",
+    "default": [1, 3, 4, 5]
+  },
+  "main_game_mode": {
+    "description": "日报和推荐使用的主模式。",
+    "type": "int",
+    "default": 5
+  },
+  "min_pick_rate": {
+    "description": "日报英雄最低出场率，避免低样本英雄误导。",
+    "type": "float",
+    "default": 2.0
+  },
+  "high_win_rate": {
+    "description": "高胜率阈值。",
+    "type": "float",
+    "default": 52.0
+  },
+  "report_top_n": {
+    "description": "日报展示英雄数量。",
+    "type": "int",
+    "default": 8
+  },
+  "equipment_fetch_limit": {
+    "description": "每日抓取英雄出装数量；0 表示抓取主模式全部英雄。",
+    "type": "int",
+    "default": 0
+  },
+  "agnes_api_key": {
+    "description": "Agnes API Key；也可用环境变量 AGNES_API_KEY。",
+    "type": "string",
+    "default": "",
+    "invisible": true
+  },
+  "agnes_base_url": {
+    "description": "Agnes OpenAI-compatible API 地址。",
+    "type": "string",
+    "default": "https://apihub.agnes-ai.com/v1"
+  },
+  "agnes_model": {
+    "description": "Agnes 模型名。",
+    "type": "string",
+    "default": "agnes-2.0-flash"
+  },
+  "agnes_enabled": {
+    "description": "是否启用 Agnes 生成推测、推荐和趋势说明。",
+    "type": "bool",
+    "default": true
+  },
+  "request_timeout": {
+    "description": "外部接口请求超时秒数。",
+    "type": "int",
+    "default": 60
+  },
+  "max_concurrency": {
+    "description": "爬取出装等多请求数据时的最大并发。",
+    "type": "int",
+    "default": 4
+  }
+}
